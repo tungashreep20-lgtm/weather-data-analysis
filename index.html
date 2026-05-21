@@ -1,0 +1,41 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Vision</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="video-bg">
+  <video autoplay muted loop>
+    <source src="https://cdn.coverr.co/videos/coverr-clouds-and-blue-sky-1560080500588?download=1080p" type="video/mp4">
+  </video>
+</div>
+
+<div class="overlay"></div>
+
+<div class="container">
+  
+  <h1>☁ Weather Vision</h1>
+  <p class="subtitle">Smart Weather Analysis Monitoring System</p>
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter City Name">
+    <button onclick="getWeather()">Search</button>
+  </div>
+
+  <div class="weather-card" id="weatherBox">
+    <h2>Search a city 🌍</h2>
+  </div>
+
+  <canvas id="weatherChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
